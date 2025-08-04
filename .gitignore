@@ -38,3 +38,6 @@ out/
 
 assessment/node_modulesgradle_output.log
 gradle_output.log
+
+### logs ###
+**.log
