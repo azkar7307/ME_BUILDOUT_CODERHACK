@@ -11,12 +11,7 @@ import static org.mockito.Mockito.times;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
-import java.time.LocalDateTime;
-import java.util.Arrays;
-import java.util.EnumSet;
-import java.util.List;
 import java.util.Optional;
-import com.crio.coderhack.dto.ScoreUpdateDto;
 import com.crio.coderhack.dto.UserRequestDto;
 import com.crio.coderhack.entity.User;
 import com.crio.coderhack.enums.Badge;
@@ -32,10 +27,6 @@ import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.mockito.junit.jupiter.MockitoSettings;
 import org.mockito.quality.Strictness;
-import org.springframework.data.domain.Page;
-import org.springframework.data.domain.PageImpl;
-import org.springframework.data.domain.PageRequest;
-import org.springframework.data.domain.Sort;
 
 @ExtendWith(MockitoExtension.class)
 @MockitoSettings(strictness = Strictness.STRICT_STUBS)
@@ -47,7 +38,6 @@ public class UserServiceImplTest {
   private UserServiceImpl userServiceImpl;
 
   private UserRequestDto requestDto;
-  private ScoreUpdateDto updateDto;
 	private User sampleUser;
 
   @BeforeEach

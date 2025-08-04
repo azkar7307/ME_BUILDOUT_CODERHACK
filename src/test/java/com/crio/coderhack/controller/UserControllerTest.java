@@ -10,8 +10,6 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 import static org.springframework.test.web.servlet.setup.MockMvcBuilders.standaloneSetup;
 import com.crio.coderhack.service.UserService;
-import com.crio.coderhack.controller.UserController;
-import com.crio.coderhack.dto.ScoreUpdateDto;
 import com.crio.coderhack.dto.UserRequestDto;
 import com.crio.coderhack.entity.User;
 import com.crio.coderhack.enums.Badge;
@@ -19,7 +17,6 @@ import com.crio.coderhack.exception.GlobalExceptionHandler;
 import com.crio.coderhack.exception.ResourceAlreadyExistException;
 import com.crio.coderhack.exception.ResourceNotFoundException;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import java.time.LocalDateTime;
 import java.util.Arrays;
 import java.util.EnumSet;
 import java.util.List;
@@ -45,7 +42,6 @@ public class UserControllerTest {
   private UserController userController;
 
   private UserRequestDto requestDto;
-  private ScoreUpdateDto updateDto;
 	private User sampleUser;
 
   @BeforeEach
